@@ -16,6 +16,10 @@ Filled daily at 08:00 Bucharest by a Claude routine. Newest day first. Fit is sc
 
 ## Daily leads
 
+### 2027-01-02 - no new matches
+
+Searched ML Engineer (Iasi), C++ Engineer (Iasi hybrid) and AI/LLM/RAG Engineer (remote Romania) via web search; snippets surfaced candidates (Grid Dynamics, Continental, CompuGroup Medical, GlobalLogic, Bentley Systems, Blyncsy, Humanrise, Accesa, NTT DATA, EPAM, Levi9 (applied)), but WebFetch could not resolve www.griddynamics.com, jobs.continental.com or careers.epam.com (outside the session's allowed network domains), so none could be opened and verified and nothing was listed.
+
 ### 2027-01-01 - no new matches
 
 Searched ML Engineer (Iasi), C++ Engineer (Iasi hybrid) and AI/LLM/RAG Engineer (remote Romania) via web search; snippets surfaced candidates (Continental, Grid Dynamics, CompuGroup Medical, GlobalLogic, Bentley Systems, Blyncsy, Humanrise, Accesa, NTT DATA, EPAM, Levi9 (applied)), but WebFetch could not resolve www.hipo.ro, remotive.com or jobs.continental.com (outside the session's allowed network domains), so none could be opened and verified and nothing was listed.
